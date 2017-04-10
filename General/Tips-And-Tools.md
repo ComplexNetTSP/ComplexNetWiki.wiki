@@ -31,6 +31,9 @@
 
 * [Calling bullshit in the age of big data](http://callingbullshit.org/index.html)
 
+### Communication
+* [English Communication for Scientists](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/contents)
+
 ### Presentations Tips
 * [Slides That Rock](http://fr.slideshare.net/slidesthatrock/slides-that-rock-9659045/34)
 * Color palettes: 
