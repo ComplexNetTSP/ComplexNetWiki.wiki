@@ -8,6 +8,7 @@
 * [Preferential Attachment Models](https://eventuallyalmosteverywhere.wordpress.com/2013/08/05/preferential-attachment-models/)
 * [Periodic Table of Network Centrality
 ](http://schochastics.net/sna/periodic.html)
+* [Eigenvalues of graphs by Laszlo Lovasz](http://www.cs.elte.hu/~lovasz/eigenvals-x.pdf)
 
 ## Classes
 * [Netsci Class Gatech](http://www.cc.gatech.edu/~dovrolis/Courses/NetSci/)
