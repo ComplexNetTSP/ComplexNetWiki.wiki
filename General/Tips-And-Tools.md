@@ -6,13 +6,13 @@
 * [biblioSTIC](http://bibliost2i.inist.fr/)
 * [IeeeXplore Telecom](http://bibproxy.int-evry.fr/login?url=http://ieeexplore.ieee.org/)
 
-## Only stuffs for Classes
+## Stuffs for Classes
 * [Grading](https://gradescope.com/)
 
 ## Open Science Tools and Reproducible Research
 ### Tools 
 * [List of OpenScience Tools](https://docs.google.com/a/luxbulb.org/spreadsheet/ccc?key=0AurNeI-ueiEEdFdwTWNnMDA0OEliNHM0WnNBQVd4eEE#gid=0)
-* [Codalab](https://codalab.org)
+* [Codalab](https://worksheets.codalab.org/)
 * [Figshare](http://figshare.com/)
 * [CERN zenodo](http://zenodo.org/)
 * [Overleaf](https://www.overleaf.com/)
