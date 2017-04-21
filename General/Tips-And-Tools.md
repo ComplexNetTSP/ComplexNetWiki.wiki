@@ -3,7 +3,7 @@
 * [VisioConference Telecom SudParis (Renater)](https://renavisio.renater.fr/)
 * Microsoft Office, send a Email to mailto:office@tem-tsp.eu
 * [Scopus](https://www-scopus-com.gate6.inist.fr)
-* [biblioSTIC](http://bibliost2i.inist.fr/)
+* [biblioSTIC](http://bibliost2i.inist.fr/) (now Bib cnrs)
 * [IeeeXplore Telecom](http://bibproxy.int-evry.fr/login?url=http://ieeexplore.ieee.org/)
 
 ## Stuffs for Classes
