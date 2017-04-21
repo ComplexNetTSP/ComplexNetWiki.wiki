@@ -13,6 +13,7 @@
 ### Tools 
 * [List of OpenScience Tools](https://docs.google.com/a/luxbulb.org/spreadsheet/ccc?key=0AurNeI-ueiEEdFdwTWNnMDA0OEliNHM0WnNBQVd4eEE#gid=0)
 * [Codalab](https://worksheets.codalab.org/)
+  * [Codalab Server Setup](https://github.com/codalab/codalab-worksheets/wiki/Server-Setup)
 * [Figshare](http://figshare.com/)
 * [CERN zenodo](http://zenodo.org/)
 * [Overleaf](https://www.overleaf.com/)
