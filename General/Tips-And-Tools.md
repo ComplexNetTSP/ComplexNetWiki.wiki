@@ -6,6 +6,9 @@
 * [biblioSTIC](http://bibliost2i.inist.fr/) (now Bib cnrs)
 * [IeeeXplore Telecom](http://bibproxy.int-evry.fr/login?url=http://ieeexplore.ieee.org/)
 
+## Administrative stuffs
+* [University Paris-Saclay Welcome Office](https://www.universite-paris-saclay.fr/fr/e-international-welcome-office)
+
 ## Stuffs for Classes
 * [Grading](https://gradescope.com/)
 
