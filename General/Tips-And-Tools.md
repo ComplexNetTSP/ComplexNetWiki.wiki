@@ -82,6 +82,8 @@
 * [How to construct a Nature summary paragraph
 ](http://t.co/xAhshxME1n)
 * Grammar and spelling: [proselint](http://proselint.com/)
+* [Why can writting a papaer be such a pain ? by Jari SARAMÄKI](https://jarisaramaki.fi/2017/04/28/why-can-writing-a-paper-be-such-a-pain/)
+  * [How to write a great abstract by Jari SARAMÄKI](https://jarisaramaki.fi/2017/05/04/how-to-write-a-great-abstract/)
 
 ## GIT
 ### Tutorials 
