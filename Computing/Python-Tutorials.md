@@ -42,3 +42,4 @@
 
 ### Books 
 * [Probabilistic Programming & Bayesian Methods for Hackers](http://camdavidsonpilon.github.io/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/)
+* [Python for Scientists and Engineers](http://pythonforengineers.com/python-for-scientists-and-engineers/)
