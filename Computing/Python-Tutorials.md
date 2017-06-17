@@ -1,5 +1,5 @@
 ## Cours
-[Python en calcul scientifique](http://calcul.math.cnrs.fr/spip.php?article164)
+* [Python en calcul scientifique](http://calcul.math.cnrs.fr/spip.php?article164)
 
 ## Pycon
 * [Ned Batchelder: Getting Started Testing - PyCon 2014](https://www.youtube.com/watch?v=FxSsnHeWQBY&ab_channel=PyCon2014)
