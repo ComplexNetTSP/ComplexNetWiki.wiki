@@ -37,9 +37,6 @@
 
 * [Calling bullshit in the age of big data](http://callingbullshit.org/index.html)
 
-### Communication
-* [English Communication for Scientists](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/contents)
-
 ### Presentations Tips
 * [Slides That Rock](http://fr.slideshare.net/slidesthatrock/slides-that-rock-9659045/34)
 * Color palettes: 
@@ -84,8 +81,10 @@
 * [How to construct a Nature summary paragraph
 ](http://t.co/xAhshxME1n)
 * Grammar and spelling: [proselint](http://proselint.com/)
-* [Why can writting a papaer be such a pain ? by Jari SARAMÄKI](https://jarisaramaki.fi/2017/04/28/why-can-writing-a-paper-be-such-a-pain/)
+* [Why can writting a paper be such a pain ? by Jari SARAMÄKI](https://jarisaramaki.fi/2017/04/28/why-can-writing-a-paper-be-such-a-pain/)
   * [How to write a great abstract by Jari SARAMÄKI](https://jarisaramaki.fi/2017/05/04/how-to-write-a-great-abstract/)
+* [English Communication for Scientists](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/contents)
+* [How to write and abstract](https://cbs.umn.edu/sites/cbs.umn.edu/files/public/downloads/Annotated_Nature_abstract.pdf)
 
 ## GIT
 ### Tutorials 
