@@ -1,6 +1,9 @@
 ## Cours
 * [Python en calcul scientifique](http://calcul.math.cnrs.fr/spip.php?article164)
 * [Using Python for Research](https://www.hsph.harvard.edu/onnela-lab/learning/)
+* [UC Berkeley the Foundations of Data Science (data8)](http://data8.org/)
+  * [Data8 textbook](https://www.inferentialthinking.com/)
+  * [Data8 class video](http://data8.org/sp17/)
 
 ## Pycon
 * [Ned Batchelder: Getting Started Testing - PyCon 2014](https://www.youtube.com/watch?v=FxSsnHeWQBY&ab_channel=PyCon2014)
