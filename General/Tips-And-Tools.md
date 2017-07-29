@@ -94,8 +94,5 @@
   * [Git lfs](https://git-lfs.github.com/)
     * [Git lfs demo](https://www.youtube.com/watch?v=uLR1RNqJ1Mw&ab_channel=GitHubTraining&Guides=)
 
-### Tools
-  * [GitLab.org](http://gitlab.org/)
-
 ### Git repository of the Research group 
 * [https://github.com/organizations/ComplexSystemTelecomSudParis](https://github.com/organizations/ComplexSystemTelecomSudParis)
