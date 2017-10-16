@@ -36,7 +36,7 @@
 * [Efficient method of calculating density of irregularly spaced points](http://stackoverflow.com/questions/6652671/efficient-method-of-calculating-density-of-irregularly-spaced-points)
 * [bokeh tile provider demo](https://www.youtube.com/watch?v=YAls_da1cF4&feature=youtu.be&ab_channel=Bokeh)
 * [Plot small network Cover of PNAS](https://vedransekara.github.io/2016/09/11/cover_pnas_code.html)
-
+* [Python graph gallery](https://python-graph-gallery.com/)
 
 ## GIS
 * [Shapefile with python](http://geoffboeing.com/2014/09/visualizing-summer-travels-part-6-projecting-spatial-data-python/)
