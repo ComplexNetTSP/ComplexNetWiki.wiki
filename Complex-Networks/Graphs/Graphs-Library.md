@@ -26,12 +26,8 @@
   - [Boris Schaling: Boost.Graph for Beginners](https://www.youtube.com/watch?v=uYvBH7TZlFk&ab_channel=BoostCon)
   - [A well-connected C++14 Boost.Graph tutorial](https://github.com/richelbilderbeek/BoostGraphTutorial)
 
-## Java
-* [Graphstream](http://graphstream-project.org/)
-
 ## Various 
 * [PageRank computation with GPU](http://devblogs.nvidia.com/parallelforall/gpu-accelerated-graph-analytics-python-numba/)
-
 
 ## Missing algorithm to implement in Graph Library
 - Katz Algorithm
