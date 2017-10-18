@@ -24,6 +24,7 @@
 * Boost video tutorials
   - Integrating Python and C++ with Boost Python [part 1](https://www.youtube.com/watch?v=GE8EsGUsC2w&ab_channel=Enthought)
   - [Boris Schaling: Boost.Graph for Beginners](https://www.youtube.com/watch?v=uYvBH7TZlFk&ab_channel=BoostCon)
+  - [A well-connected C++14 Boost.Graph tutorial](https://github.com/richelbilderbeek/BoostGraphTutorial)
 
 ## Java
 * [Graphstream](http://graphstream-project.org/)
