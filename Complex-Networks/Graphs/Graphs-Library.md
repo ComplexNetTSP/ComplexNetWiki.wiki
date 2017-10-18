@@ -21,11 +21,12 @@
   - [Quick tour of Boost graph library](http://www.boost.org/doc/libs/1_55_0/libs/graph/doc/quick_tour.html)
   - [Getting started with the Boost Graph Library](http://www.technical-recipes.com/2015/getting-started-with-the-boost-graph-library/)
   - [The Boost Graph Library Documentation](https://markqiu.files.wordpress.com/2009/12/boost-graph-library.pdf)
+  - [A well-connected C++14 Boost.Graph tutorial](https://github.com/richelbilderbeek/BoostGraphTutorial)
+
 * Boost video tutorials
   - Integrating Python and C++ with Boost Python [part 1](https://www.youtube.com/watch?v=GE8EsGUsC2w&ab_channel=Enthought)
   - [Boris Schaling: Boost.Graph for Beginners](https://www.youtube.com/watch?v=uYvBH7TZlFk&ab_channel=BoostCon)
-  - [A well-connected C++14 Boost.Graph tutorial](https://github.com/richelbilderbeek/BoostGraphTutorial)
-
+  
 ## Various 
 * [PageRank computation with GPU](http://devblogs.nvidia.com/parallelforall/gpu-accelerated-graph-analytics-python-numba/)
 
