@@ -49,6 +49,9 @@
   * Cantarel
   * Gotham
   * Glode
+* Handwritten Font
+  * Gunny Rewrittem
+  * Ludicrous
 * Find font: [Fontsquirrel](https://www.fontsquirrel.com/)
  
 ## Latex
