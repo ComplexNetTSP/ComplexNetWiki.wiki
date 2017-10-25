@@ -9,7 +9,7 @@ Welcome to the Complex Network wiki! You can find topics in the sidebar on the r
 
 |image:wiki/assets/book.png[link="General",align="center"]
 |image:wiki/assets/lightbulb.png[link="Complex-Network",align="center"]
-|image:wiki/assets/db.png[width=50,link="Data-Repositories",align="center"]
+|image:wiki/assets/db.png[width=75,link="Data-Repositories",align="center"]
 |image:wiki/assets/bug.png[link="Computing",align="center"]
 
 |link:General[General]
