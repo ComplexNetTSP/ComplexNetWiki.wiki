@@ -5,10 +5,11 @@ Welcome to the Complex Network wiki! You can find topics in the sidebar on the r
 
 [width="99%",options="header",]
 |====
-|General |Complex Network |Computing
+|General |Complex Network |Data Repositories |Computing
 
 |image:wiki/assets/book.png[link="General",align="center"]
 |image:wiki/assets/lightbulb.png[link="Complex-Network",align="center"]
+|image:wiki/assets/bug.png[link="Data-Repositories",align="center"]
 |image:wiki/assets/bug.png[link="Computing",align="center"]
 
 |link:General[General]
