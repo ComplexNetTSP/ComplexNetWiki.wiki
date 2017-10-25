@@ -14,7 +14,8 @@
   * [[GraphX]]
   * [[Snap]]
   * [[Graph Database]]
-* Datasets
+
+**Data Repositories**
   * [[General Datasets]]
   * [[Nature Scientific Data Datasets|Nature Scientific Data]]
   * [[Networks Datasets]]
@@ -22,7 +23,6 @@
   * [[Renewable Energy Datasets|Renewable energy datasets]]
 
 **Computing**
-* [[General Tips]]
 * [[Python Tutorials]]
 * Scientific Computing with Python
   * [[Data Mining]]
