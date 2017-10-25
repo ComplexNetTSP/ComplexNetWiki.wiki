@@ -26,7 +26,7 @@
 * [Making your code citable (zenodo)](https://zenodo.org/)
   * [Making Your Code Citable (Github)](https://guides.github.com/activities/citable-code/)
 * [Github Classroom](https://classroom.github.com/classrooms)
-* [Github for data package: quiltdata.com](quiltdata.com)
+* [Manage data like code: quiltdata.com](quiltdata.com)
 
 ### Tutorials 
 * [Building a data archiving service using the GitHub API, figshare and Zenodo](http://arfon.org/building-a-data-archiving-service-using-the-github-api-figshare-and-zenodo)
