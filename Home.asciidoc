@@ -1,4 +1,4 @@
-== Complex Net Wiki Pages
+= Complex Net Wiki Pages
 Welcome to the Complex Network wiki! You can find topics in the sidebar on the right.
 
 [[quick-navigation]]
