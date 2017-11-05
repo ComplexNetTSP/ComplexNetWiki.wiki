@@ -1,5 +1,6 @@
 ## Generale
 * [Computational Statistics in Python](http://people.duke.edu/~ccc14/sta-663/index.html)
+* [Numerical Approximation Methods by Harold Cohen](https://link-springer-com.ins2i.bib.cnrs.fr/book/10.1007/978-1-4419-9837-8)
 
 ## Algebra
 * [Singular Matrix](http://www.onmyphd.com/?p=invertible.singular.ill.conditioned.matrix)
