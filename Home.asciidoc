@@ -11,12 +11,12 @@ Welcome to the Complex Network wiki! You can find topics in the sidebar on the r
 
 |image:wiki/assets/book.png[link="General",align="center"]
 |image:wiki/assets/lightbulb.png[link="Complex-Network",align="center"]
-|image:wiki/assets/db.png[width=75,link="Data-Repositories",align="center"]
+|image:wiki/assets/db.png[width=75,link="Data_Repositories",align="center"]
 |image:wiki/assets/bug.png[link="Computing",align="center"]
 
 |link:General[General]
 |link:Complex-Network[Complex Network]
-|link:Data-Repositories[Data Repositories]
+|link:Data_Repositories[Data_Repositories]
 |link:Computing[Computing]
 
 |====
