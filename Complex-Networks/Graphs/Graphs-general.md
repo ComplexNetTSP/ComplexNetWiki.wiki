@@ -55,6 +55,7 @@
 * [Network Analysis and Visualization with R and igraph
 ](http://kateto.net/networks-r-igraph)
 * [Data science of facebook](http://blog.stephenwolfram.com/2013/04/data-science-of-the-facebook-world/)
+* [OSMnx: Python for street networks](https://github.com/gboeing/osmnx)
 
 ### File format
 * [The General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/)
