@@ -18,3 +18,4 @@
   * [EM algorithm](http://www.nature.com/nbt/journal/v26/n8/pdf/nbt1406.pdf)
 * [Networks Demystified 3: The Power Law Rant](http://www.scottbot.net/HIAL/?p=17824)
 * [Math Programming](http://jeremykun.com/program-gallery/)
+* [Information Theory: A Tutorial Introduction](https://arxiv.org/pdf/1802.05968.pdf)
