@@ -36,6 +36,7 @@
 ### Critical thinking
 
 * [Calling bullshit in the age of big data](http://callingbullshit.org/index.html)
+* [class on peer review](https://publons.com/academy/module/)
 
 ### Presentations Tips
 * [Slides That Rock](http://fr.slideshare.net/slidesthatrock/slides-that-rock-9659045/34)
