@@ -5,8 +5,7 @@
 * Statistics, Data Mining, and Machine Learning in Astronomy, Željko Ivezic ́et al, 2014.
 * [Real computing make Real, Forman S. Acton, 1996.](	
 https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/RealComputingMadeReal/Real.pdf)
-* Think Complexity, Allen B. Downey, 2012.
-* [Think Bayes: Bayesian Statistics in Python, 2013](http://www.greenteapress.com/thinkbayes/thinkbayes.pdf)
+* [Think Bayes: Bayesian Statistics in Python, 2013 (FREE)](http://www.greenteapress.com/thinkbayes/thinkbayes.pdf)
 * [Python for Data Analysis, Wes McKinney, 2013.](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/PythonforDataAnalysis/PythonforDataAnalysis.pdf)
 * [Python Cookbook, David Beazley and Brian K. Jones, 2013.](	
 https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/PythonCookbook/PythonCookbook.pdf)
@@ -21,7 +20,7 @@ https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Computa
 * [Effective Python: 59 Specific Ways to Write Better Python, Brett Slatkin, 2015.](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Python/+Effective+Python+-+59+Specific+Ways+to+Write+Better+Python.pdf)
 * [Introduction to the Modeling and Analysis of Complex Systems, Hiroki Sayama, 2015](http://textbooks.opensuny.org/introduction-to-the-modeling-and-analysis-of-complex-systems/)
 * [Python for Finance Analyze Big Financial Data, Yves Hilpisch, O'Reilly 2014](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/PythonForFinance/Python+for+Finance.pdf)
-* [The Boost Graph Tutorial](https://github.com/richelbilderbeek/BoostGraphTutorial)
+* [The Boost Graph Tutorial (FREE)](https://github.com/richelbilderbeek/BoostGraphTutorial)
 * [Data Science from Scratch First Principles with Python, Joel Grus, 2015](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Data+Scienc+From+Scratch/Data+Science+from+Scratch.pdf)
 * [Introduction to Programming in Python, Robert Sedgewick, Kevin Wayne, Robert Dondero](http://introcs.cs.princeton.edu/python/home/)
 * [A Guide to Temporal Networks](https://www.amazon.com/Guide-Temporal-Networks-Complexity-Science/dp/178634114X/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=1478942526&sr=8-1)
