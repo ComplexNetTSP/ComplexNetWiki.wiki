@@ -21,7 +21,7 @@ https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Computa
 * [Effective Python: 59 Specific Ways to Write Better Python, Brett Slatkin, 2015.](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Python/+Effective+Python+-+59+Specific+Ways+to+Write+Better+Python.pdf)
 * [Introduction to the Modeling and Analysis of Complex Systems, Hiroki Sayama, 2015](http://textbooks.opensuny.org/introduction-to-the-modeling-and-analysis-of-complex-systems/)
 * [Python for Finance Analyze Big Financial Data, Yves Hilpisch, O'Reilly 2014](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/PythonForFinance/Python+for+Finance.pdf)
-* [The Boost Graph Library: User Guide and Reference Manual](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/BGL/BGL.pdf)
+* [The Boost Graph Tutorial](https://github.com/richelbilderbeek/BoostGraphTutorial)
 * [Data Science from Scratch First Principles with Python, Joel Grus, 2015](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Data+Scienc+From+Scratch/Data+Science+from+Scratch.pdf)
 * [Introduction to Programming in Python, Robert Sedgewick, Kevin Wayne, Robert Dondero](http://introcs.cs.princeton.edu/python/home/)
 * [A Guide to Temporal Networks](https://www.amazon.com/Guide-Temporal-Networks-Complexity-Science/dp/178634114X/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=1478942526&sr=8-1)
