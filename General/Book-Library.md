@@ -18,7 +18,7 @@ https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/AlgirthmsDesign/A
 * [Scopatz and Huff, Effective Computation in Physics, 2015.](	
 https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Computation+in+Physics/Effective+Computation+in+Physics.epub)
 * [Effective Python: 59 Specific Ways to Write Better Python, Brett Slatkin, 2015.](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Python/+Effective+Python+-+59+Specific+Ways+to+Write+Better+Python.pdf)
-* [Introduction to the Modeling and Analysis of Complex Systems, Hiroki Sayama, 2015](http://textbooks.opensuny.org/introduction-to-the-modeling-and-analysis-of-complex-systems/)
+* [Introduction to the Modeling and Analysis of Complex Systems, Hiroki Sayama, 2015 (FREE)](http://textbooks.opensuny.org/introduction-to-the-modeling-and-analysis-of-complex-systems/)
 * [Python for Finance Analyze Big Financial Data, Yves Hilpisch, O'Reilly 2014](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/PythonForFinance/Python+for+Finance.pdf)
 * [The Boost Graph Tutorial (FREE)](https://github.com/richelbilderbeek/BoostGraphTutorial)
 * [Data Science from Scratch First Principles with Python, Joel Grus, 2015](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Data+Scienc+From+Scratch/Data+Science+from+Scratch.pdf)
