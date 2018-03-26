@@ -6,6 +6,7 @@
 * [Real computing make Real, Forman S. Acton, 1996.](	
 https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/RealComputingMadeReal/Real.pdf)
 * Think Complexity, Allen B. Downey, 2012.
+* [Think Bayes: Bayesian Statistics in Python](http://www.greenteapress.com/thinkbayes/thinkbayes.pdf)
 * [Python for Data Analysis, Wes McKinney, 2013.](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/PythonforDataAnalysis/PythonforDataAnalysis.pdf)
 * [Python Cookbook, David Beazley and Brian K. Jones, 2013.](	
 https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/PythonCookbook/PythonCookbook.pdf)
