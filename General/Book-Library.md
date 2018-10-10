@@ -25,3 +25,4 @@ https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Computa
 * [Introduction to Programming in Python, Robert Sedgewick, Kevin Wayne, Robert Dondero](http://introcs.cs.princeton.edu/python/home/)
 * [A Guide to Temporal Networks](https://www.amazon.com/Guide-Temporal-Networks-Complexity-Science/dp/178634114X/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=1478942526&sr=8-1)
 * [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook)
+* [Introduction to Linear Algebra (Gilbert Strang)](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Introduction+to+Linear+Algebra/Introduction+to+Linear+Algebra%2C+4th+edition--Gilbert+Strang.pdf)
