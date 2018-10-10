@@ -6,6 +6,7 @@
 * [Singular Matrix](http://www.onmyphd.com/?p=invertible.singular.ill.conditioned.matrix)
 * [Eigenvalues, eigenvectors and eigendecomposition](http://www.onmyphd.com/?p=eigen.decomposition)
 * [Singular Value Decomposition Part 2: Theorem, Proof, Algorithm](https://jeremykun.com/2016/05/16/singular-value-decomposition-part-2-theorem-proof-algorithm/)
+*  [Numerical Linear Algebra](https://github.com/fastai/numerical-linear-algebra/blob/master/README.md)
 
 ## Statistics
 * [Probability Cheatsheet](http://www.wzchen.com/probability-cheatsheet/)
