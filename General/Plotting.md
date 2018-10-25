@@ -9,6 +9,7 @@
 * [Plot.ly](https://plot.ly/)
 * [Palettable](https://jiffyclub.github.io/palettable/)
 * [Metapost Tutorial](https://staff.science.uva.nl/a.j.p.heck/Courses/mptut.pdf)
+* [Tikz - Network manual](https://arxiv.org/pdf/1709.06005.pdf)
 
 ### Creating high-quality graphics in MATLAB/MatplotLib
 - Creating high-quality graphics in MATLAB 
