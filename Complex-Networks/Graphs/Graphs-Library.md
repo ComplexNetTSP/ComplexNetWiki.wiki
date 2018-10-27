@@ -12,6 +12,10 @@
    - [Networkit youtube tutorial](https://www.youtube.com/watch?v=RtZyHCGyeIk&ab_channel=KITinformatik)
 * [Multilayer Networks Library for Python (Pymnet)](http://people.maths.ox.ac.uk/kivela/mln_library/)
 
+## Julia
+* [LightGraphs](https://github.com/JuliaGraphs/LightGraphs.jl)
+   - [Julia Graphs Tutorial](https://github.com/JuliaGraphs/JuliaGraphsTutorials)
+
 ## C/C++
 ### Boost library
 
