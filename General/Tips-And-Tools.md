@@ -39,6 +39,8 @@
 * [class on peer review](https://publons.com/academy/module/)
 
 ### Presentations Tips
+* [Dan Larremore, Giving a Talk](https://t.co/5jyFHjbvYg)
+* [Sam Way, Data Visualization](https://t.co/5jyFHjbvYg)
 * [Slides That Rock](http://fr.slideshare.net/slidesthatrock/slides-that-rock-9659045/34)
 * Color palettes: 
   * [colourlovers](http://www.colourlovers.com/palettes/most-loved/all-time/meta?page=2)
