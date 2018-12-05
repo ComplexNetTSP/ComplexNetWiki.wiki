@@ -29,6 +29,8 @@
 - [Implementation of typographic and design principles](http://nbviewer.ipython.org/gist/olgabot/5357268)
 
 ## Example (good example)
+
+* [Top 50 matplotlib Visualizations](https://www.machinelearningplus.com/plots/top-50-matplotlib-visualizations-the-master-plots-python/#24.-Joy-Plot)
 * [Heatmap with matplotlib using matshow](http://stackoverflow.com/questions/21519709/heatmap-with-matplotlib-using-matshow)
 * [Example of clean plot](http://phys.org/news/2016-01-evidence-bad.html)
 * [Reordering matrix elements to reflect column and row clustering in naiive python](http://stackoverflow.com/questions/2455761/reordering-matrix-elements-to-reflect-column-and-row-clustering-in-naiive-python)
