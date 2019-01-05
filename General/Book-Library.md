@@ -27,4 +27,4 @@ https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Computa
 * [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook)
 * [Introduction to Linear Algebra (Gilbert Strang)](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Introduction+to+Linear+Algebra/Introduction+to+Linear+Algebra%2C+4th+edition--Gilbert+Strang.pdf)
 * [Hands-On Machine Learning with Scikit-Learn and TensorFlow (Aurélien Géron)](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Hands-on+Machine+Learning+with+Scikit-Learn+and+TensorFlow/Aure%CC%81lien+Ge%CC%81ron-Hands-On+Machine+Learning+with+Scikit-Learn+and+TensorFlow_+Concepts%2C+Tools%2C+and+Techniques+to+Build+Intelligent+Systems-O%E2%80%99Reilly+Media+(2017).pdf)
-* [Visualization Analysis & Design](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Visualization+analysis+and+design/Visualization+analysis+and+design.pdf)
+* [Visualization Analysis & Design, 2014](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Visualization+analysis+and+design/Visualization+analysis+and+design.pdf)
