@@ -1,3 +1,6 @@
+## Tutorial on Data Visualization
+* [Fundamentals of Data Visualization, Claus O. Wilke](https://serialmentor.com/dataviz/index.html)
+
 ## Scientific Plotting
 * [Matplotlib](http://matplotlib.org/)
   * [Mpltools](http://tonysyu.github.io/mpltools/)
