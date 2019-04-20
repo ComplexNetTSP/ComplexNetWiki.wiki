@@ -2,7 +2,8 @@
 
 #### Julia 
 
-* I [julia book](https://benlauwens.github.io/ThinkJulia.jl/latest/book.html)
+* [julia book](https://benlauwens.github.io/ThinkJulia.jl/latest/book.html)
+* [Julia Cheat Sheet](https://juliadocs.github.io/Julia-Cheat-Sheet/)
 
 #### Python 
 
