@@ -12,4 +12,3 @@
   * [[Data Mining]]
   * [[Parallel Processing]]
   * [[Scientific Computing]]
-* [[Julia]]
