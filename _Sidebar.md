@@ -22,7 +22,7 @@
   * [[Power Grid Datasets|PowerGrid datasets]]
   * [[Renewable Energy Datasets|Renewable energy datasets]]
 
-**Computing**
+**[[Computing]]**
 * [[Python Tutorials]]
 * Scientific Computing with Python
   * [[Data Mining]]
