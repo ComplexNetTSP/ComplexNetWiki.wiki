@@ -29,3 +29,4 @@ https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Computa
 * [Hands-On Machine Learning with Scikit-Learn and TensorFlow (Aurélien Géron)](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Hands-on+Machine+Learning+with+Scikit-Learn+and+TensorFlow/Aure%CC%81lien+Ge%CC%81ron-Hands-On+Machine+Learning+with+Scikit-Learn+and+TensorFlow_+Concepts%2C+Tools%2C+and+Techniques+to+Build+Intelligent+Systems-O%E2%80%99Reilly+Media+(2017).pdf)
 * [Visualization Analysis & Design, 2014](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Visualization+analysis+and+design/Visualization+analysis+and+design.pdf)
 * [Fundamentals of Data Visualization, Claus O. Wilke](https://serialmentor.com/dataviz/index.html)
+* [Epidemic on Networks](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Mathematics+of+Epidemics+on+Networks/Mathematics+of+Epidemics+on+Networks.pdf)
