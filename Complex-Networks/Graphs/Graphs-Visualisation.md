@@ -14,10 +14,8 @@
 * [Cytospscape](http://www.cytoscape.org/)
 
 ### Tutorials
-* [How to Tidy up Network Visualizations? An IEEE VIS'13 tutorial by Hans-Jörg Schulz and Christophe Hurter](http://www.informatik.uni-rostock.de/~hs162/hairball/tutorial.html)
 * [Visualizing Networks beyond the hairball](http://fr.slideshare.net/OReillyStrata/visualizing-networks-beyond-the-hairball)
 * [Gephi introduction (Martin Grandjean)](http://www.martingrandjean.ch/gephi-introduction/)
-* [Visualizing-networks](https://fr.slideshare.net/freshdatabos/visualizing-networks)
 
 ### Example 
 * [Fun with Sankey diagrams with IPython](http://spencerboucher.com/sankey/)
