@@ -12,7 +12,7 @@
 * [Gephi](http://gephi.org/)
 * [Cytospscape](http://www.cytoscape.org/)
 
-### python 
+### Python 
 * [Networkx Edge Bundling](https://github.com/jkbren/networkx-edge-bundling)
 * [WebWeb](https://github.com/dblarremore/webweb)
 * [Nxviz](https://nxviz.readthedocs.io/en/latest/usage.html#plots)
