@@ -20,6 +20,3 @@
 ### Tutorials
 * [Visualizing Networks beyond the hairball](http://fr.slideshare.net/OReillyStrata/visualizing-networks-beyond-the-hairball)
 * [Gephi introduction (Martin Grandjean)](http://www.martingrandjean.ch/gephi-introduction/)
-
-### Example 
-* [Fun with Sankey diagrams with IPython](http://spencerboucher.com/sankey/)
