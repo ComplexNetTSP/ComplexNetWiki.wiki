@@ -1,5 +1,5 @@
 ## Tutorial on Data Visualization
-* [Fundamentals of Data Visualization, Claus O. Wilke](https://serialmentor.com/dataviz/index.html)
+* [Fundamentals of Data Visualization, Claus O. Wilke](https://clauswilke.com/dataviz/) [youtube](https://www.youtube.com/watch?v=g-AzIYsyqvo&list=WL&index=42&t=1053s&ab_channel=SantaFeInstitute)
 
 ## Scientific Plotting
 * [Matplotlib](http://matplotlib.org/)
