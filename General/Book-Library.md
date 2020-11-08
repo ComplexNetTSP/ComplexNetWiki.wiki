@@ -30,3 +30,4 @@ https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Effective+Computa
 * [Visualization Analysis & Design, 2014](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Visualization+analysis+and+design/Visualization+analysis+and+design.pdf)
 * [Fundamentals of Data Visualization, Claus O. Wilke](https://serialmentor.com/dataviz/index.html)
 * [Epidemic on Networks](https://s3-eu-west-1.amazonaws.com/luxbulb.org/Resources/Books/Mathematics+of+Epidemics+on+Networks/Mathematics+of+Epidemics+on+Networks.pdf)
+* [Statistical Rethinking](https://s3.console.aws.amazon.com/s3/object/luxbulb.org?region=eu-west-1&prefix=Resources/Books/Statistical+Rethinking/Statistical+Rethinking+A+Bayesian+Course+with+Examples+in+R+and+Stan.pdf)
